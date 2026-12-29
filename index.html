@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartHire ATS | Recruitment Made Simple</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Smart<span>Hire</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="jobs.html">Find Jobs</a>
+        <a href="#features">Features</a>
+        <a href="#workflow">How It Works</a>
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="register.html" class="btn btn-primary">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO: the first thing visitors see ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="tag">Smart Recruitment &amp; Applicant Tracking</p>
+        <h1>Hire the right people, <span>faster.</span></h1>
+        <p class="lead">Post jobs, review resumes, schedule interviews and onboard new employees from one platform.</p>
+
+        <!-- Search form: sends the typed words to jobs.html -->
+        <form class="search-box" id="jobSearchForm" action="jobs.html" method="get">
+          <input type="text" id="searchKeyword" name="keyword" placeholder="Job title or skill" aria-label="Job title or skill">
+          <input type="text" id="searchLocation" name="location" placeholder="Location" aria-label="Location">
+          <button type="submit" class="btn btn-primary">Search Jobs</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES: one card per user role ===== -->
+    <section class="section" id="features">
+      <div class="container">
+        <h2>Built for every role</h2>
+        <p class="section-sub">Each user gets the tools they need.</p>
+        <div class="grid">
+          <article class="card">
+            <div class="icon">A</div>
+            <h3>Admin</h3>
+            <p>Manage users and roles, and view hiring analytics.</p>
+          </article>
+          <article class="card">
+            <div class="icon">HR</div>
+            <h3>HR Team</h3>
+            <p>Publish jobs, screen resumes, schedule interviews and send offers.</p>
+          </article>
+          <article class="card">
+            <div class="icon">C</div>
+            <h3>Candidates</h3>
+            <p>Search jobs, upload a resume, apply and track your status.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORKFLOW: the 7 recruitment steps ===== -->
+    <section class="section section-grey" id="workflow">
+      <div class="container">
+        <h2>How hiring works</h2>
+        <p class="section-sub">From job post to first day.</p>
+        <!-- <ol> is a numbered list; CSS draws the number circles -->
+        <ol class="steps">
+          <li>Job Posted</li>
+          <li>Candidate Applies</li>
+          <li>HR Screening</li>
+          <li>Interview</li>
+          <li>Selected</li>
+          <li>Offer</li>
+          <li>Onboarding</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== SAMPLE JOBS (will come from the database later) ===== -->
+    <section class="section">
+      <div class="container">
+        <h2>Featured openings</h2>
+        <p class="section-sub">Sample listings for demonstration.</p>
+        <div class="grid">
+          <article class="card">
+            <span class="badge">Full-time</span>
+            <h3>Frontend Developer</h3>
+            <p>Hyderabad &middot; 0–2 years</p>
+            <a href="jobs.html" class="card-link">View jobs &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="badge">Internship</span>
+            <h3>Python Developer Intern</h3>
+            <p>Visakhapatnam &middot; Fresher</p>
+            <a href="jobs.html" class="card-link">View jobs &rarr;</a>
+          </article>
+          <article class="card">
+            <span class="badge">Full-time</span>
+            <h3>HR Executive</h3>
+            <p>Bengaluru &middot; 1–3 years</p>
+            <a href="jobs.html" class="card-link">View jobs &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CALL TO ACTION ===== -->
+    <section class="cta">
+      <div class="container">
+        <h2>Ready to start your next chapter?</h2>
+        <p>Create a free candidate account and apply today.</p>
+        <a href="register.html" class="btn btn-light">Create Account</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 SmartHire ATS &middot; Internship project at QVETO Technology</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
